@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Building an Enterprise Network Design & Security Lab — VLANs, OSPF, ACLs, multi-site topology, all from scratch<br><br>👯 Open to network security labs, SIEM projects, anything NOC/SOC hands-on<br><br>🤝 Chasing real SOC exposure — Splunk, Microsoft Sentinel, the tools that actually matter<br><br>🌱 Grinding Security+ right now, deep in threat detection and log analysis<br><br>💬 Hit me up about VLAN segmentation, inter-VLAN routing, or why `clock rate` kills half the WAN labs<br><br>⚡ Off the clock: Breach main in Valorant — same mindset as SOC work, control the chaos before it spreads about<br>⚡ Fun fact
+🔭 Building an Enterprise Network Design & Security Lab — VLANs, OSPF, ACLs, multi-site topology, all from scratch<br><br>👯 Open to network security labs, SIEM projects, anything NOC/SOC hands-on<br><br>🤝 Chasing real SOC exposure — Splunk, Microsoft Sentinel, the tools that actually matter<br><br>🌱 Grinding Security+ right now, deep in threat detection and log analysis<br><br>💬 Hit me up about VLAN segmentation, inter-VLAN routing, or why `clock rate` kills half the WAN labs<br><br>⚡⚡ Fun fact: Breach main in Valorant — same mindset as SOC work, control the chaos before it spreads about<br>
 
 
 ## 🌐 Socials:
